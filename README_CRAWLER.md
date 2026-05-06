@@ -1,8 +1,7 @@
-# Web Crawler Ético – Trabalho Laboratorial
+Crawler_Lab
 
 Crawler simples em Python para navegar em páginas web, extrair títulos e ligações, respeitando `robots.txt`, atrasos entre pedidos e limites de páginas. Os dados são guardados num único ficheiro JSON.
-
-## Funcionalidades (de acordo com os requisitos do enunciado)
+Funcionalidades:
 
 - Acede a uma página inicial e extrai:
   - **Título** da página  
@@ -16,7 +15,7 @@ Crawler simples em Python para navegar em páginas web, extrair títulos e liga�
 - **Opção adicional**: ficar apenas dentro do mesmo domínio da URL inicial (`mesmo_dominio=True`)
 - Guarda os resultados num ficheiro `crawler_resultados.json` (formato pedido no enunciado)
 
-## Tecnologias utilizadas
+Tecnologias
 
 - Python 3.x
 - `requests` – para obter o conteúdo das páginas
@@ -26,7 +25,9 @@ Crawler simples em Python para navegar em páginas web, extrair títulos e liga�
 - `time` – para os atrasos entre pedidos
 - `json` – para guardar os resultados
 
-## Instalação
-
+Instalação
 Instalado:
 pip install requests beautifulsoup4
+
+Aviso legal
+Este crawler foi desenvolvido para fins académicos no âmbito de um trabalho laboratorial. O utilizador é o único responsável por verificar os termos de serviço de cada site e por garantir que a atividade de rastreio é permitida e respeita a legislação de proteção de dados (RGPD, etc.).
